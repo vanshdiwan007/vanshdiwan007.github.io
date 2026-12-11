@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vansh Diwan | Embedded Systems Engineer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1120;
+            color: #e5e7eb;
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #111827;
+            position: sticky;
+            top: 0;
+        }
+
+        header h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: #e5e7eb;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            padding: 70px 10%;
+        }
+
+        .hero {
+            min-height: 75vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            color: #38bdf8;
+        }
+
+        .hero h3 {
+            font-size: 24px;
+            margin: 10px 0;
+        }
+
+        .hero p {
+            max-width: 650px;
+            color: #cbd5e1;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 22px;
+            background: #0284c7;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            width: fit-content;
+        }
+
+        h2.section-title {
+            color: #38bdf8;
+            margin-bottom: 25px;
+            font-size: 30px;
+        }
+
+        .skills, .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #111827;
+            padding: 22px;
+            border-radius: 10px;
+            border: 1px solid #263449;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #cbd5e1;
+        }
+
+        .card a {
+            display: inline-block;
+            margin-top: 12px;
+            color: #38bdf8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #111827;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 650px) {
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0 7px;
+                font-size: 14px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>Vansh Diwan</h2>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Hi, I'm Vansh Diwan</h1>
+    <h3>ECE Student | Embedded Systems & Firmware Enthusiast</h3>
+    <p>
+        I am an Electronics and Communication Engineering student
+        interested in embedded systems, microcontrollers, firmware
+        development and IoT. I enjoy working with hardware, sensors
+        and programming to develop practical solutions.
+    </p>
+    <a class="button" href="#projects">Explore My Projects</a>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <p>
+        I have practical experience with microcontrollers, sensors,
+        embedded programming and IoT-based systems. I have worked
+        on projects using ESP32, ESP8266 and ATmega32. I am eager
+        to improve my technical skills and begin my career in
+        embedded firmware development.
+    </p>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="skills">
+        <div class="card">
+            <h3>Programming</h3>
+            <p>C, Embedded C, AVR Assembly</p>
+        </div>
+        <div class="card">
+            <h3>Microcontrollers</h3>
+            <p>ESP32, ESP8266, ATmega32</p>
+        </div>
+        <div class="card">
+            <h3>Communication</h3>
+            <p>UART, SPI, I2C</p>
+        </div>
+        <div class="card">
+            <h3>Tools & Technologies</h3>
+            <p>Arduino IDE, VS Code, GitHub, IoT, Blynk</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">My Projects</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>IoT Health Monitoring System</h3>
+            <p>
+                ESP8266-based health monitoring system using
+                temperature and pulse oximeter sensors with
+                OLED and Blynk Cloud.
+            </p>
+            <a href="https://github.com/vanshdiwan007/IoT-Health-Monitoring-System">View Project</a>
+        </div>
+
+        <div class="card">
+            <h3>Automated Sun Tracking System</h3>
+            <p>
+                ESP32-based solar tracking system designed
+                to adjust panel orientation according to
+                sunlight intensity.
+            </p>
+            <a href="https://github.com/vanshdiwan007/Automated-Sun-Tracking-System">View Project</a>
+        </div>
+
+        <div class="card">
+            <h3>Digital Dice</h3>
+            <p>
+                ATmega32-based digital dice using AVR Assembly
+                and a seven-segment display.
+            </p>
+            <a href="https://github.com/vanshdiwan007/Digital-Dice-ATmega32">View Project</a>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <p>GitHub: <a href="https://github.com/vanshdiwan007">github.com/vanshdiwan007</a></p>
+    <p>Email: Add your professional email address here.</p>
+    <p>LinkedIn: Add your LinkedIn profile link here.</p>
+</section>
+
+<footer>
+    <p>© 2026 Vansh Diwan | Embedded Systems Portfolio</p>
+</footer>
+
+</body>
+</html>
