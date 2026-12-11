@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vansh Diwan - Electronics and Communication Engineering student interested in Embedded Systems, Firmware Development and IoT.">
+    <title>Vansh Diwan | Embedded Systems Engineer</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1120;
+            color: #e5e7eb;
+            line-height: 1.7;
+        }
+
+        header {
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #111827;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: #e5e7eb;
+            text-decoration: none;
+            margin-left: 22px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            padding: 75px 10%;
+        }
+
+        .hero {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .hero .intro {
+            color: #38bdf8;
+            font-size: 17px;
+        }
+
+        .hero h1 {
+            font-size: 52px;
+            margin: 10px 0;
+        }
+
+        .hero h3 {
+            font-size: 25px;
+            color: #94a3b8;
+            margin-bottom: 18px;
+        }
+
+        .hero p {
+            max-width: 700px;
+            color: #cbd5e1;
+        }
+
+        .button {
+            display: inline-block;
+            margin: 22px 12px 0 0;
+            padding: 11px 23px;
+            background: #0284c7;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: #0369a1;
+        }
+
+        .outline-button {
+            background: transparent;
+            border: 1px solid #38bdf8;
+            color: #38bdf8;
+        }
+
+        .outline-button:hover {
+            background: #0284c7;
+            color: white;
+        }
+
+        .section-title {
+            color: #38bdf8;
+            font-size: 30px;
+            margin-bottom: 25px;
+        }
+
+        .about-text {
+            max-width: 850px;
+            color: #cbd5e1;
+        }
+
+        .skills, .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #111827;
+            padding: 24px;
+            border-radius: 10px;
+            border: 1px solid #263449;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #38bdf8;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #cbd5e1;
+            font-size: 15px;
+        }
+
+        .card a {
+            display: inline-block;
+            margin-top: 15px;
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        .experience {
+            max-width: 850px;
+        }
+
+        .experience .card {
+            margin-bottom: 18px;
+        }
+
+        .contact-links p {
+            margin: 12px 0;
+        }
+
+        .contact-links a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        .contact-links a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #111827;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 650px) {
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .hero h3 {
+                font-size: 20px;
+            }
+
+            section {
+                padding: 55px 7%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>Vansh Diwan</h2>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <p class="intro">HELLO, WELCOME TO MY PORTFOLIO</p>
+
+    <h1>Hi, I'm Vansh Diwan</h1>
+
+    <h3>ECE Student | Embedded Systems & Firmware Enthusiast</h3>
+
+    <p>
+        I am an Electronics and Communication Engineering student
+        passionate about embedded systems, microcontrollers,
+        firmware development and IoT. I enjoy combining electronics
+        and programming to build practical hardware-based solutions.
+    </p>
+
+    <div>
+        <a href="#projects" class="button">Explore My Projects</a>
+        <a href="https://github.com/vanshdiwan007" target="_blank" class="button outline-button">GitHub Profile</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+
+    <p class="about-text">
+        I am an Electronics and Communication Engineering student
+        with an interest in embedded systems and firmware engineering.
+        I have hands-on project experience with ESP32, ESP8266,
+        ATmega32, sensors, microcontrollers and IoT technologies.
+
+        I have worked on projects involving health monitoring,
+        solar tracking and digital electronics. I also completed
+        industrial training in Robotics and Automation, where I
+        gained exposure to KUKA industrial robots and Mastercam.
+
+        I am continuously improving my programming, electronics
+        and problem-solving skills and looking for opportunities
+        to begin my career in embedded systems and firmware development.
+    </p>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="skills">
+
+        <div class="card">
+            <h3>Programming Languages</h3>
+            <p>C, Embedded C, AVR Assembly</p>
+        </div>
+
+        <div class="card">
+            <h3>Microcontrollers</h3>
+            <p>ESP32, ESP8266, ATmega32</p>
+        </div>
+
+        <div class="card">
+            <h3>Communication Protocols</h3>
+            <p>UART, SPI, I2C</p>
+        </div>
+
+        <div class="card">
+            <h3>Hardware & Electronics</h3>
+            <p>Sensors, Actuators, OLED Displays, Seven-Segment Displays</p>
+        </div>
+
+        <div class="card">
+            <h3>Tools & Platforms</h3>
+            <p>Arduino IDE, VS Code, GitHub, Blynk Cloud</p>
+        </div>
+
+        <div class="card">
+            <h3>Areas of Interest</h3>
+            <p>Embedded Systems, Firmware Development, IoT, Robotics and Automation</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="projects">
+
+        <div class="card">
+            <h3>IoT-Based Health Monitoring System</h3>
+
+            <p>
+                Developed an IoT-based health monitoring system
+                using ESP8266, MAX30100/MAX30102, DS18B20 and OLED.
+                The system monitors heart rate, SpO2 and body
+                temperature and sends readings to Blynk Cloud.
+            </p>
+
+            <a href="https://github.com/vanshdiwan007/IoT-Health-Monitoring-System" target="_blank">View Project on GitHub →</a>
+        </div>
+
+        <div class="card">
+            <h3>Automated Sun Tracking System</h3>
+
+            <p>
+                Developed a two-axis solar tracking system using
+                ESP32 and light-dependent resistors. The system
+                adjusts the solar panel direction according to
+                sunlight intensity.
+            </p>
+
+            <a href="https://github.com/vanshdiwan007/Automated-Sun-Tracking-System" target="_blank">View Project on GitHub →</a>
+        </div>
+
+        <div class="card">
+            <h3>Digital Dice Using ATmega32</h3>
+
+            <p>
+                Designed a digital dice using ATmega32,
+                AVR Assembly and a seven-segment display.
+                The system generates a random dice value
+                when the user presses a button.
+            </p>
+
+            <a href="https://github.com/vanshdiwan007/Digital-Dice-ATmega32" target="_blank">View Project on GitHub →</a>
+        </div>
+
+    </div>
+</section>
+
+<section id="experience">
+    <h2 class="section-title">Training & Experience</h2>
+
+    <div class="experience">
+        <div class="card">
+            <h3>Industrial Robotics & Automation Training</h3>
+
+            <p><strong>Indo-German Training | 15 Days</strong></p>
+
+            <p>
+                Gained practical exposure to industrial robotics
+                and automation. Worked with KUKA industrial robots
+                and explored Mastercam, sensors, actuators and
+                automation concepts.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="contact-links">
+
+        <p>
+            Email:
+            <a href="mailto:vjbhai159@gmail.com">vjbhai159@gmail.com</a>
+        </p>
+
+        <p>
+            LinkedIn:
+            <a href="https://www.linkedin.com/in/vanshdiwan-" target="_blank">linkedin.com/in/vanshdiwan-</a>
+        </p>
+
+        <p>
+            GitHub:
+            <a href="https://github.com/vanshdiwan007" target="_blank">github.com/vanshdiwan007</a>
+        </p>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Vansh Diwan | Embedded Systems Portfolio</p>
+</footer>
+
+</body>
+</html>
